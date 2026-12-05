@@ -10,6 +10,8 @@ The following entries are excluded from the processed products for the **GOODS-S
 jw01180008001_04101_00001_nrc* (WCS issue)
 jw01180008001_10101_00001_nrc* (WCS issue)
 
+jw01180023001_02101*nrc*long* (Excessive outliers)
+
 jw01180025001_03201*nrc*long*
 jw01180025001_05201*nrc*long*
 jw01180025001_07201*nrc*long*
