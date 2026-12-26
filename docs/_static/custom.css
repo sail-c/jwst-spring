@@ -416,7 +416,7 @@ a {
   transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
 }
 
-.fitsmap-field-card.is-goodss { --fitsmap-card-image: url("fitsmap/goodss-card.webp"); }
+.fitsmap-field-card.is-goodss { --fitsmap-card-image: url("fitsmap/goodss-card.webp?v=goodss20261205"); }
 .fitsmap-field-card.is-cosmos { --fitsmap-card-image: url("fitsmap/cosmos-card.webp"); }
 .fitsmap-field-card.is-egs { --fitsmap-card-image: url("fitsmap/egs-card.webp"); }
 .fitsmap-field-card.is-goodsn { --fitsmap-card-image: url("fitsmap/goodsn-card.webp"); }

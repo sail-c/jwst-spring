@@ -10,7 +10,13 @@ window.GOODSS_CONFIG = {
   "downsampleFactor": 1,
   "pixelScaleArcsec": 0.03,
   "orientation": "north-up, east-left",
-  "webpQuality": 80,
+  "webpQuality": {
+    "RGB_ENHANCED": 80,
+    "F150W": 80,
+    "F277W": 80,
+    "F444W": 80
+  },
+  "tileVersion": "goodss20261205",
   "webpMethod": 2,
   "center": {
     "ra": 53.12604870016444,
@@ -73,9 +79,9 @@ window.GOODSS_CONFIG = {
         "sampleCount": 203231
       },
       "F444W": {
-        "median": 0.000508295139297843,
-        "sigma": 0.0019936672280542553,
-        "originalLow": -0.00248220570278354,
+        "median": 0.000507903634570539,
+        "sigma": 0.0019952016185503453,
+        "originalLow": -0.002484898793254979,
         "originalHigh": 0.8897275328636169,
         "sampleCount": 224062
       }
@@ -91,5 +97,26 @@ window.GOODSS_CONFIG = {
     "ellipseZoom": 7,
     "maxDisplayRadiusNative": 300,
     "path": "catalog/7/{x}/{y}.bin?v=catalog2"
-  }
+  },
+  "inputs": [
+    {
+      "band": "F150W",
+      "file": "hlsp_goodss_jwst_nircam_all_F150W_030mas_v1.6_drz.fits",
+      "bytes": 9398773440,
+      "modifiedUTC": "2025-04-27T08:14:55.999009+00:00"
+    },
+    {
+      "band": "F277W",
+      "file": "hlsp_goodss_jwst_nircam_all_F277W_030mas_v1.6_drz.fits",
+      "bytes": 9398773440,
+      "modifiedUTC": "2025-04-28T05:47:37.563793+00:00"
+    },
+    {
+      "band": "F444W",
+      "file": "hlsp_goodss_jwst_nircam_all_F444W_030mas_v1.6_drz.fits",
+      "bytes": 9398776320,
+      "modifiedUTC": "2026-12-05T12:45:21.057932+00:00"
+    }
+  ],
+  "catalogInput": "ALL_CANDELS_JWST_final_goodss_v2.fits"
 };
